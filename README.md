@@ -41,4 +41,10 @@ Cours de l'association DataScIIEnce pour l'année 2026-2027, présidé par Leona
 - Terminologie et hyperparamètres (optimizer, loss, learning_rate, batch, epochs, etc.)
 - Retour sur l'under/overfitting, notions de early stopping et de dropout.
 
+## TP6 : Présentation du NLP (Natural Language Processing) - 3 décembre 2026
+- Découverte des librairies nltk, gensim
+- Notions de stopwords, lemmatization et stemming
+- Classification thématique d'articles
+- Avis clients, Analyse sentimentale et Naive Bayes
+
 En construction...
