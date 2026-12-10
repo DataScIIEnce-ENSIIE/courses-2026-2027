@@ -47,4 +47,10 @@ Cours de l'association DataScIIEnce pour l'année 2026-2027, présidé par Leona
 - Classification thématique d'articles
 - Avis clients, Analyse sentimentale et Naive Bayes
 
+## TP7 : Computer Vision et traitement d'images
+- Computer Vision (CV) et Machine Learning (Reprise de modèles comme RandomForestClassifier ou KNeighborsClassifier)
+- CV et Deep Learning - CNN (Convolutionnal Neural Networks)
+- Notion de Convolution et de Pooling
+- Ouverture vers YOLO et OpenPose
+
 En construction...
